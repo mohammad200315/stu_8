@@ -680,7 +680,7 @@ document.querySelector('#buildPlan').addEventListener('click', () => {
   const template = PLAN_TEMPLATES[duration]?.[interest] || PLAN_TEMPLATES[2].mix;
   const list = document.querySelector('#routeList');
 
-  const durationLabel = duration === 1 ? 'يوم واحد' : duration === 2 ? 'يومان' : `${duration} أيام`;
+  const durationLabel = duration === 1 ? 'يوم واحد' : duration === 2 ? 'يومان' : `${duration} أيام100`;
   const budgetLabel = budget === 'low' ? 'اقتصادي' : budget === 'mid' ? 'متوسط' : 'شامل';
   document.querySelector('#planLabel').textContent = `${durationLabel} · ${budgetLabel}`;
 
